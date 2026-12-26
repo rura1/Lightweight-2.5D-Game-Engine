@@ -1,3 +1,5 @@
+use crate::entity;
+
 #[derive(Clone, Copy)]
 pub struct Position {
     x: f32,
@@ -45,4 +47,18 @@ impl std::fmt::Display for Position {
 fn test_projection(){
     let pos = Position::new(4.0, 2.0, 1.0);
     assert_eq!(pos.to_screen(), (2.0, 2.0));
+}
+
+#[test]
+fn test_translate(){
+    let mut pos = Position::new(4.0, 2.0, 1.0);
+    pos.translate(5.0, 7.0, 1.0);
+    assert_eq!((pos.x, pos.y, pos.z), (9.0, 9.0, 2.0));
+}
+
+#[test]
+fn test_distance(){
+    let pos = Position::new(4.0, 2.0, 1.0);
+    let pos2 = Position::new(7.0, 6.0, 1.0);
+    assert_eq!(pos.distance_to(&pos2), 5.0)
 }
