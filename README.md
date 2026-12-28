@@ -1,5 +1,8 @@
-# Presque 3D
-Presque 3D (French for "almost 3D") is a lightweight 2.5D isometric game engine written in Rust, designed with older hardware in mind.
+# Presq'3D
+
+Presq'3D (from the French *presque*, meaning "almost")
+is a lightweight 2.5D isometric game engine written in Rust,
+designed with older hardware in mind.
 
 ## Overview
 
